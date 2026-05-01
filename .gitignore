@@ -1,0 +1,14 @@
+# Compiled provider binary
+terraform-provider-quantumapi
+terraform-provider-quantumapi.exe
+
+# Local Terraform state from `examples/`
+**/.terraform
+**/.terraform.lock.hcl
+**/terraform.tfstate
+**/terraform.tfstate.backup
+**/crash.log
+
+# Go test artifacts
+coverage.out
+*.test
